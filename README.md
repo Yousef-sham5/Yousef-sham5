@@ -21,7 +21,7 @@
 |:--|:--|
 | Programming | **R** (dplyr, tidyr, ggplot2, R Markdown) · **Python** (pandas, NumPy) · **C** · **MATLAB** · **Git** |
 | Data analysis | Cleaning and validating large datasets (8.9M raw rows), regulatory threshold screening, block-bootstrap confidence intervals, regression, design of experiments (2² factorial) |
-| Process safety | `▓▓▓▓▓▓▓▓▓░░░` **18 / 24** CCPS SAChE courses: fundamentals, toxicology, reactivity, fire, explosion hazards, source models |
+| Process safety | `▓▓▓▓▓▓▓▓▓▓▓▓` **24 / 24** CCPS SAChE courses: fundamentals, toxicology, reactivity, fire, explosion hazards, source models |
 | Certificates | **Microsoft:** Python Development Professional · **IBM:** Data Analytics with Excel and R Professional · **Google:** AI Professional · **MathWorks:** MATLAB Onramp, Statistics Onramp |
 | Motion design | **Adobe After Effects** · animated product ads (side work) |
 
