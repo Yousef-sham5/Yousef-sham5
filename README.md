@@ -1,6 +1,4 @@
-<img src="https://yousef-sham5.github.io/assets/img/logo.svg" width="72" height="72" alt="Yousef Shamsaldeen logo">
-
-# Yousef Shamsaldeen
+# <img src="https://yousef-sham5.github.io/assets/img/logo.svg?v=2" width="40" height="40" align="center" alt="Logo"> Yousef Shamsaldeen
 
 **Chemical engineering undergrad (3rd year) in Kuwait.** I work where process engineering meets messy data: distillation simulation in DWSIM and Python, industrial air quality analysis in R, data validation for a published photocatalysis study, and process safety training on the side.
 
