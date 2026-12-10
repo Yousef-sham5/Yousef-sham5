@@ -29,7 +29,7 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 - **Compared the Ship Channel refinery corridor** with nearby Houston sites and DFW.
 - **Ship Channel NO₂ runs higher and ozone lower all day.** Adding NO₂ back closes 52% of that ozone gap.
 
-**Stack:** `R (dplyr, ggplot2)` · `R Markdown` · `Git`
+**Stack:** `R (dplyr, ggplot2)` · `R Markdown`
 
 ### [Photocatalytic Dye Degradation Study](https://link.springer.com/article/10.1007/s11356-026-38209-6)
 *Research Assistant · Published in Environmental Science and Pollution Research (2026)*
