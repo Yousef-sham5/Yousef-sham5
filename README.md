@@ -1,12 +1,25 @@
 # <img src="https://yousef-sham5.github.io/assets/img/logo.svg?v=4" width="40" height="40" align="top" alt="Logo"> Yousef Shamsaldeen
 
-**Chemical engineering undergrad (3rd year) in Kuwait.** I work where process engineering meets messy data: distillation simulation in DWSIM and Python, industrial air quality analysis in R, data validation for a published photocatalysis study, and process safety training on the side.
+**Chemical engineering undergrad (3rd year) in Kuwait.** I work where process engineering meets messy data: process verification of a commercial tablet line in SQL and Minitab, distillation simulation in DWSIM and Python, industrial air quality analysis in R, and data validation for a published photocatalysis study.
 
 `American University of the Middle East` · `Honors & Dean's List (4/4 semesters)` · `Open to summer 2027 internships`
 
 ---
 
 ## 🧪 Projects
+
+### [Continued Process Verification of a Commercial Tablet Line](https://github.com/Yousef-sham5/tablet-line-cpv)
+*Complete · Dec 2026*
+
+After approval, the FDA expects a manufacturer to keep checking that the process stays in control. I applied that check (CPV) to 1,005 real production batches of a film-coated tablet in 4 strengths, with dissolution as the quality attribute.
+
+- **Cleaned 4.72M rows of 10-second press data in SQL** and rebuilt 4 of the authors' per-batch features. Press speed and start-up waste match on all 1,005 batches. Time at speed 0 matches on 950, and all 55 misses are weekend batches.
+- **Reproduced the paper's capability results:** pooled Ppk of 1.05 for average dissolution and 1.53 for minimum dissolution (paper: 1.52).
+- **Split by strength, the pooled number hides a risk.** 20 mg and 40 mg sit at Ppk 1.10 and 1.02, below the common 1.33 target.
+- **I-MR charts flag 14 out-of-control results** even though no batch failed spec, and 13 of them happen mid-campaign.
+- **Fit a regression** where strength plus 8 inputs explain 32.9% of the variation in minimum dissolution, then wrote a monitoring plan.
+
+**Stack:** `SQL (SQLite)` · `Minitab` · `Excel`
 
 ### [THF-Water Solvent Recovery](https://github.com/Yousef-sham5/thf-solvent-recovery)
 *Complete · Nov 2026*
@@ -45,7 +58,7 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 
 - **Programming:** R (dplyr, tidyr, ggplot2, R Markdown) · Python (pandas, NumPy) · SQL (SQLite) · C · MATLAB · Git
 - **Process simulation:** DWSIM (distillation columns, choosing a property model, running simulations from Python)
-- **Data analysis:** cleaning and validating large datasets (8.9M raw rows), regulatory threshold screening, regression, design of experiments (2² factorial)
+- **Data analysis:** cleaning and validating large datasets (8.9M raw rows), statistical process control (I-MR charts, Ppk capability) in Minitab, regression, regulatory threshold screening, design of experiments (2² factorial)
 - **Process safety:** `▓▓▓▓▓▓▓▓▓▓▓▓` **24 / 24** CCPS SAChE courses: fundamentals, toxicology, reactivity, fire, explosion hazards, source models
 - **Certificates:** **Microsoft** Python Development Professional · **IBM** Data Analytics with Excel and R Professional · **Google** AI Professional · **MathWorks** MATLAB Onramp, Statistics Onramp
 - **Motion design:** Adobe After Effects, animated product ads (side work)
