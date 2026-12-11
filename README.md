@@ -52,6 +52,14 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 
 **Stack:** `Python (pandas, NumPy)` · `Excel`
 
+### [Wildcard: Hydrogen Fuel Cell Chem-E-Car](https://github.com/Yousef-sham5/hydrogen-cheme-car)
+*Team Captain · 2026 AIChE Chem-E-Car Competition*
+
+- **The car stops when its hydrogen runs out.** A Horizon H-12 PEM fuel cell drives four motors, and water from a tank pushes the loaded H₂ into the cell, so the water level left in the bottle sets the distance.
+- **Built a MATLAB calibration from 6 test runs** that turns a target distance into a hydrogen load: 0.180 m per mL of H₂ (R² = 0.987), so a 12 m target needs 56.0 mL.
+
+**Stack:** `MATLAB (polyfit, interp1)`
+
 ---
 
 ## 🛠️ Skills and certifications
