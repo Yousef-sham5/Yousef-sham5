@@ -72,7 +72,7 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 
 ## 🛠️ Skills and certifications
 
-- **Programming:** R (dplyr, tidyr, ggplot2, R Markdown) · Python (pandas, NumPy, scikit-learn) · SQL (SQLite) · C · MATLAB · PowerShell · ROOT · Git
+- **Programming:** R (dplyr, tidyr, ggplot2) · Python (pandas, NumPy, scikit-learn) · SQL (SQLite) · C · MATLAB · PowerShell · ROOT · Git
 - **Process simulation:** DWSIM (distillation columns, choosing a property model, running simulations from Python)
 - **Data analysis:** cleaning and validating large datasets (8.9M raw rows), statistical process control (I-MR charts, Ppk capability) in Minitab, regression, regulatory threshold screening, design of experiments (2² factorial)
 - **Process safety:** `▓▓▓▓▓▓▓▓▓▓▓▓` **24 / 24** CCPS SAChE courses: fundamentals, toxicology, reactivity, fire, explosion hazards, source models
