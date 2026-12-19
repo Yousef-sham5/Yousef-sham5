@@ -44,16 +44,24 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 
 **Stack:** `R (dplyr, tidyr, ggplot2, patchwork)`
 
+---
+
+## 🔬 Research Experience
+
 ### [Photocatalytic Dye Degradation Study](https://link.springer.com/article/10.1007/s11356-026-38209-6)
-*Research Assistant · Published in Environmental Science and Pollution Research (2026)*
+*Undergraduate Researcher · Published in Environmental Science and Pollution Research (2026)*
 
 - **Reproduced the study's Ridge regression model** on all 135 lab trials in Python and Excel (R² = 0.866, inside the paper's range), then used residual plots to find where it breaks: up to 45% predicted removal at pH 5.5 where the lab measured 1%.
 - **The study** used green Ag/TiO₂ photocatalysts to break down Acid Orange 10 azo dye under white LED light, combining lab experiments, DFT calculations and ML-guided regression.
 
 **Stack:** `Python (pandas, NumPy)` · `Excel`
 
-### [Wildcard: Hydrogen Fuel Cell Chem-E-Car](https://github.com/Yousef-sham5/hydrogen-cheme-car)
-*Team Captain · 2026 AUM Chem-E-Car Competition*
+---
+
+## 🏆 Competitions
+
+### [Hydrogen Fuel Cell Chem-E-Car](https://github.com/Yousef-sham5/hydrogen-cheme-car)
+*Team Captain · 3rd place of 17 teams · 2026 AUM Chem-E-Car Competition, hosted by the AUM Green Energy Club*
 
 - **The car stops when its hydrogen runs out.** A Horizon H-12 PEM fuel cell drives four motors, and water from a tank pushes the loaded H₂ into the cell, so the water level left in the bottle sets the distance.
 - **Built a MATLAB calibration from 6 test runs** that turns a target distance into a hydrogen load: 0.180 m per mL of H₂ (R² = 0.987), so a 12 m target needs 56.0 mL.
