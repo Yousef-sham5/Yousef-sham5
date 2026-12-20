@@ -49,7 +49,8 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 ### [Photocatalytic Dye Degradation Study](https://link.springer.com/article/10.1007/s11356-026-38209-6)
 *Undergraduate Researcher · Published in Environmental Science and Pollution Research (2026)*
 
-- **Reproduced the study's Ridge regression model** on all 135 lab trials in Python and Excel (R² = 0.866, inside the paper's range), then used residual plots to find where it breaks: up to 45% predicted removal at pH 5.5 where the lab measured 1%.
+- **Reproduced the study's Ridge regression model** on all 135 lab trials in Python and Excel (R² = 0.866, inside the paper's range).
+- **Used residual plots to find where the model breaks:** it predicts up to 45% removal at pH 5.5, where the lab measured 1%.
 - **The study** used green Ag/TiO₂ photocatalysts to break down Acid Orange 10 azo dye under white LED light, combining lab experiments, DFT calculations and ML-guided regression.
 
 **Stack:** `Python (pandas, NumPy)` · `Excel`
@@ -61,15 +62,14 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 ### [Tyre-to-Tile](https://shamsion.com/projects/tyre-to-tile/)
 ***1st place** · Spot the Green Competition*
 
-- **Kuwait has dumped about 42 million used tyres in its desert.** The piles have caught fire more than once, there's no public plan to clear them, and at today's clearing rate they won't be gone until around 2100.
-- **The idea turns that rubber into gym floor tiles.** Each tile is shredded tyre rubber over a piezo disc layer, so every step makes a little electricity that lights the tile and counts the step.
-- **Built a working prototype:** a piezo disc wired to an ESP32 and an LED, inside a 3D-printed tray and lid under a rubber mat. Step on it and the LED flashes and the step gets logged.
-- **Built the booth website**, where visitors see the pile's timeline and scale and play a game to clear it in 20 seconds.
+- **Kuwait has dumped about 42 million used tyres in its desert**, with no public plan to clear them. The idea turns that rubber into gym floor tiles over a piezo layer, so every step lights the tile and gets counted.
+- **Built a working prototype:** a piezo disc wired to an ESP32 and an LED in a 3D-printed tray under a rubber mat. Step on it and the LED flashes and the step is logged.
+- **Built the booth website**, where visitors play a game to clear the pile in 20 seconds.
 
 **Stack:** `ESP32` · `Piezo sensor` · `3D printing`
 
 ### [Hydrogen Fuel Cell Chem-E-Car](https://github.com/Yousef-sham5/hydrogen-cheme-car)
-*Team Captain · **3rd place of 17 teams** · 2026 AUM Chem-E-Car Competition, hosted by the AUM Green Energy Club*
+***3rd place of 17 teams** · Team Captain · 2026 AUM Chem-E-Car Competition, hosted by the AUM Green Energy Club*
 
 - **The car stops when its hydrogen runs out.** A Horizon H-12 PEM fuel cell drives four motors, and water from a tank pushes the loaded H₂ into the cell, so the water level left in the bottle sets the distance.
 - **Built a MATLAB calibration from 6 test runs** that turns a target distance into a hydrogen load: 0.180 m per mL of H₂ (R² = 0.987), so a 12 m target needs 56.0 mL.
