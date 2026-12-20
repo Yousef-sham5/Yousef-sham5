@@ -64,6 +64,7 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 
 - **Kuwait has dumped about 42 million used tyres in its desert**, with no public plan to clear them. The idea turns that rubber into gym floor tiles over a piezo layer, so every step lights the tile and gets counted.
 - **Built a working prototype:** a piezo disc wired to an ESP32 and an LED in a 3D-printed tray under a rubber mat. Step on it and the LED flashes and the step is logged.
+
 **Stack:** `ESP32` · `Piezo sensor` · `3D printing`
 
 ### [Hydrogen Fuel Cell Chem-E-Car](https://github.com/Yousef-sham5/hydrogen-cheme-car)
