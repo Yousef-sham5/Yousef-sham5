@@ -47,7 +47,7 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 ## 🔬 Research Experience
 
 ### [Photocatalytic Dye Degradation Study](https://link.springer.com/article/10.1007/s11356-026-38209-6)
-*Undergraduate Researcher · Published in Environmental Science and Pollution Research (2026)*
+*Undergraduate Researcher · Oct 2026 – Present · Published in Environmental Science and Pollution Research (2026)*
 
 - **Reproduced the study's Ridge regression model** on all 135 lab trials in Python and Excel (R² = 0.866, inside the paper's range).
 - **Used residual plots to find where the model breaks:** it predicts up to 45% removal at pH 5.5, where the lab measured 1%.
@@ -64,8 +64,6 @@ How does the air next to Houston's Ship Channel refineries compare with the rest
 
 - **Kuwait has dumped about 42 million used tyres in its desert**, with no public plan to clear them. The idea turns that rubber into gym floor tiles over a piezo layer, so every step lights the tile and gets counted.
 - **Built a working prototype:** a piezo disc wired to an ESP32 and an LED in a 3D-printed tray under a rubber mat. Step on it and the LED flashes and the step is logged.
-- **Built the booth website**, where visitors play a game to clear the pile in 20 seconds.
-
 **Stack:** `ESP32` · `Piezo sensor` · `3D printing`
 
 ### [Hydrogen Fuel Cell Chem-E-Car](https://github.com/Yousef-sham5/hydrogen-cheme-car)
